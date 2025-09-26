@@ -1,0 +1,69 @@
+{
+  "Hombro": {
+    "Deltoides": {
+      "Anterior": "eleva el brazo hacia adelante",
+      "Lateral": "eleva el brazo hacia los lados",
+      "Posterior": "lleva el brazo hacia atrás y ayuda en rotación externa"
+    }
+  },
+  "Pecho": {
+    "Pectoral mayor": {
+      "Clavicular (superior)": "parte superior del pecho, se activa en press inclinado",
+      "Esternal (medio)": "parte media del pecho, press plano",
+      "Abdominal (inferior)": "parte inferior, press declinado o fondos"
+    },
+    "Pectoral menor": "debajo del pectoral mayor, ayuda a la estabilidad del hombro"
+  },
+  "Espalda": {
+    "Dorsal ancho": "extensión, aducción y rotación interna del brazo",
+    "Trapecio": {
+      "Superior": "eleva la escápula",
+      "Medio": "retrae la escápula",
+      "Inferior": "baja la escápula"
+    },
+    "Lumbar": "extensión de columna y estabilidad",
+    "Romboides": "retraen y estabilizan la escápula"
+  },
+  "Bíceps": {
+    "Bíceps braquial": "flexión del codo y supinación del antebrazo",
+    "Cabeza corta": "más interno, ayuda en flexión del brazo",
+    "Cabeza larga": "más externo, define la parte externa del brazo",
+    "Braquial": "debajo del bíceps, empuja hacia afuera el bíceps al flexionar"
+  },
+  "Tríceps": {
+    "Cabeza larga": "parte interna del brazo, ayuda en extensión y estabilización del hombro",
+    "Cabeza lateral": "parte externa, define el corte del brazo",
+    "Cabeza medial": "interna, se activa en extensiones de codo y movimientos completos"
+  },
+  "Antebrazo": {
+    "Flexores": "flexión de muñeca y dedos",
+    "Extensores": "extensión de muñeca y dedos",
+    "Pronadores y supinadores": "rotación del antebrazo"
+  },
+  "Abdomen": {
+    "Recto abdominal": "la tabla frontal, flexión del tronco",
+    "Oblicuos externos": "rotación y flexión lateral del tronco",
+    "Oblicuos internos": "debajo de los externos, ayudan en torsión y estabilización",
+    "Transverso abdominal": "profundo, estabiliza el core"
+  },
+  "Pierna": {
+    "Cuádriceps": {
+      "Recto femoral": "parte frontal del muslo",
+      "Vasto lateral": "parte externa del muslo",
+      "Vasto medial": "parte interna del muslo",
+      "Vasto intermedio": "debajo del recto femoral"
+    },
+    "Glúteos": {
+      "Glúteo mayor": "extensión y rotación externa de cadera",
+      "Glúteo medio": "abducción y estabilización de cadera",
+      "Glúteo menor": "abducción y rotación interna de cadera"
+    },
+    "Aductores": "aducción de pierna",
+    "Gemelos": "gastrocnemio y sóleo, flexión plantar del pie"
+  },
+  "Cuello": {
+    "Esternocleidomastoideo": "flexiona y rota la cabeza",
+    "Escalenos": "flexionan lateralmente el cuello y ayudan a la respiración",
+    "Trapecio superior": "eleva el cuello y hombros"
+  }
+}
